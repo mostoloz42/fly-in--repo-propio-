@@ -1,0 +1,27 @@
+nb_drones: 3
+start_hub: start 0 0 [color=green]
+hub: gate_hell1 2 0 [color=red max_drones=1]
+hub: gate_hell2 3 0 [color=red max_drones=1]
+hub: gate_hell3 4 0 [color=red max_drones=1]
+hub: gate_hell4 5 0 [color=red max_drones=1]
+hub: gate_hell5 6 0 [color=red max_drones=1]
+hub: micro_gate1 7 0 [color=orange max_drones=1]
+hub: overflow_hell1 7 1 [zone=restricted color=maroon max_drones=2]
+hub: overflow_hell4 7 -1 [zone=restricted color=maroon max_drones=2]
+hub: conv_restricted1 10 2 [zone=restricted color=darkred max_drones=1]
+hub: conv_restricted7 10 -2 [zone=restricted color=darkred max_drones=1]
+hub: final_merge 13 0 [color=violet max_drones=5]
+end_hub: impossible_goal 16 0 [color=rainbow]
+connection: start-gate_hell1 [max_link_capacity=1]
+connection: gate_hell1-gate_hell2 [max_link_capacity=1]
+connection: gate_hell2-gate_hell3 [max_link_capacity=1]
+connection: gate_hell3-gate_hell4 [max_link_capacity=1]
+connection: gate_hell4-gate_hell5 [max_link_capacity=1]
+connection: gate_hell5-micro_gate1
+connection: micro_gate1-overflow_hell1
+connection: micro_gate1-overflow_hell4
+connection: overflow_hell1-conv_restricted1
+connection: overflow_hell4-conv_restricted7
+connection: conv_restricted1-final_merge
+connection: conv_restricted7-final_merge
+connection: final_merge-impossible_goal

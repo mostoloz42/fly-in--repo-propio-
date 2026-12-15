@@ -1,0 +1,1 @@
+#custom_exception sera la clase padre de todas las excepciones custom, que tendra un metodo de print error (con colores o algo) que heredaran las hijas

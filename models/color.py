@@ -20,9 +20,9 @@ class Color():
     def translate_to_ansi(color: str) -> str:
         if (color.lower() not in Color.color_dict.keys()):
             print("Unknown color, using default color")
-            return ("")
+            return (Color.reset)
         else:
-            return Color.color_dict[color.lower()]
+            return (Color.color_dict[color.lower()])
 
     @staticmethod
     def print_rainbow(log_msg: str) -> None:

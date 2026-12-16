@@ -99,8 +99,11 @@ def	parse_doc(doc: str) -> Map:
                 map_data.conn_list.append(parse_conn(line_data))
             case "start_hub:":
                 map_data.start_hub = parse_hub(line_data)
+                map_data.zone_list.append(map_data.start_hub)
             case "end_hub:":
                 map_data.goal_hub = parse_hub(line_data)
+                map_data.zone_list.append(map_data.goal_hub)
+
             case _:
                 raise Exception(f"Unknown instruction on line {doc_lines.index(i)}: {i}")
     if (nb_drones <= 0 or not map_data.start_hub or not map_data.goal_hub

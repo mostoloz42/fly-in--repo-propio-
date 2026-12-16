@@ -1,4 +1,4 @@
-from pydantic import BaseModel, Field, model_validator
+from pydantic import BaseModel, Field
 from models import Color
 from enum import Enum
 
@@ -8,6 +8,7 @@ class ZoneType(Enum):
     RESTRICTED = "restricted"
     PRIORITY = "priority"
 
+
 class Zone(BaseModel):
     name: str = Field(min_length=1, max_length=20)
     zone_type: ZoneType = Field(default=ZoneType.NORMAL)
@@ -16,4 +17,3 @@ class Zone(BaseModel):
     priority: int = Field(default=1)
     x: int
     y: int
-

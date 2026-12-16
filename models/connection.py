@@ -1,5 +1,4 @@
-from models import Zone
-from pydantic import BaseModel, Field, model_validator
+from pydantic import BaseModel, Field
 
 
 class Connection(BaseModel):

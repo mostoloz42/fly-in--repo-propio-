@@ -5,5 +5,5 @@ import sys
 
 if __name__ == "__main__":
     # use_colors = sys.stdout.isatty() -> Comprobar si el output se esta escribiendo en consola o en un archivo a parte con > x.log
-    test: Color
-    parse_doc("./map.txt")
+    map: Map = parse_doc("./map.txt")
+    validate_map(map)

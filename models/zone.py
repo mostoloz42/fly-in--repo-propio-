@@ -10,14 +10,10 @@ class ZoneType(Enum):
 
 class Zone(BaseModel):
     name: str = Field(min_length=1, max_length=20)
-    zone_type: ZoneType = Field(default="normal")
+    zone_type: ZoneType = Field(default=ZoneType.NORMAL)
     max_drones: int = Field(default=1, ge=0)
     color: str = Field(default=Color.reset)
     priority: int = Field(default=1)
     x: int
     y: int
 
-    @model_validator(mode="after")
-    def validate_data(self) -> "Zone":
-        if (self.zone_type == ZoneType.BLOCKED):
-            self.max_drones = 0

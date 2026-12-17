@@ -1,6 +1,7 @@
 from models import Zone
 from models import Drone
 from models import Connection
+import sys
 
 
 class Map():
@@ -9,6 +10,7 @@ class Map():
     conn_list: list[Connection]
     start_hub: Zone
     goal_hub: Zone
+    use_colors: bool = sys.stdout.isatty()
 
     def __init__(self):
         self.zone_list = []

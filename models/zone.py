@@ -2,6 +2,7 @@ from pydantic import BaseModel, Field
 from models import Color
 from enum import Enum
 
+
 class ZoneType(Enum):
     NORMAL = "normal"
     BLOCKED = "blocked"

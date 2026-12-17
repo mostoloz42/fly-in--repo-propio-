@@ -1,6 +1,5 @@
 
 
 if __name__ == "__main__":
-    text= "      hola_que_tal_como_estais                         "
-    text.strip()
-    print(text)
+    test: list[str] = ["0", "1", "2", "3", "abc"]
+    print(test[5])
